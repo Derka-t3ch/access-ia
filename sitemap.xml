@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://access-ia.netlify.app/</loc><lastmod>2026-10-25</lastmod><priority>1.0</priority></url>
+  <url><loc>https://access-ia.netlify.app/association/</loc><lastmod>2026-10-25</lastmod><priority>0.7</priority></url>
+  <url><loc>https://access-ia.netlify.app/interventions/</loc><lastmod>2026-10-25</lastmod><priority>0.9</priority></url>
+  <url><loc>https://access-ia.netlify.app/avant-de-partager/</loc><lastmod>2026-10-25</lastmod><priority>0.9</priority></url>
+  <url><loc>https://access-ia.netlify.app/conseils/</loc><lastmod>2026-10-25</lastmod><priority>0.8</priority></url>
+  <url><loc>https://access-ia.netlify.app/conseils/arnaque-coucou-maman/</loc><lastmod>2026-10-25</lastmod><priority>0.7</priority></url>
+  <url><loc>https://access-ia.netlify.app/conseils/faux-sms-colis-ameli-amende/</loc><lastmod>2026-10-25</lastmod><priority>0.7</priority></url>
+  <url><loc>https://access-ia.netlify.app/conseils/reconnaitre-image-generee-par-ia/</loc><lastmod>2026-10-25</lastmod><priority>0.7</priority></url>
+  <url><loc>https://access-ia.netlify.app/don/</loc><lastmod>2026-10-25</lastmod><priority>0.7</priority></url>
+  <url><loc>https://access-ia.netlify.app/demande/</loc><lastmod>2026-10-25</lastmod><priority>0.7</priority></url>
+  <url><loc>https://access-ia.netlify.app/mentions-legales/</loc><lastmod>2026-10-25</lastmod><priority>0.3</priority></url>
+  <url><loc>https://access-ia.netlify.app/accessibilite/</loc><lastmod>2026-10-25</lastmod><priority>0.3</priority></url>
+</urlset>
